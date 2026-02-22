@@ -69,3 +69,5 @@
 
 # Metrics
 *.jmx filter=lfs diff=lfs merge=lfs -text
+
+docs/** linguist-generated
